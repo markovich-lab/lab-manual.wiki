@@ -1,4 +1,4 @@
-To be populated once we start meeting in Fall 2026!
+Meetings will take place from 9-10am in Katie's office (NTHP 208). 
 
 ## Fall 2026
 * 08/19 - First meeting ever for the Markovich Lab. Intros, overview, set topics for next few meetings.
