@@ -2,7 +2,7 @@ Meetings will take place from 9-10am in Katie's office (NTHP 208).
 
 ## Fall 2026
 * 08/19 - First meeting ever for the Markovich Lab. Intros, overview, set topics for next few meetings.
-* 08/26 - TBD
+* 08/26 - Computing / Git Tutorial
 * 09/02 - TBD
 * 09/09 - TBD
 * 09/16 - No meeting, Katie at IAH World Groundwater Congress
