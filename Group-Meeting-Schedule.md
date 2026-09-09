@@ -6,8 +6,8 @@ Meetings will take place from 9-10am in Katie's office (NTHP 208).
 * 09/02 - Intro to Modeling
 * 09/09 - Katie practice presentation
 * 09/16 - No meeting, Katie at IAH World Groundwater Congress
-* 09/23 - Book club: classical GW paper
-* 09/30 - TBD
+* 09/23 - Book club: classical GW paper (Ellie picks)
+* 09/30 - Book club: classical GW paper (Mackenzie picks)
 * 10/07 - TBD
 * 10/14 - No meeting, Katie at GSA Annual Meeting
 * 10/21 - Mackenzie defense practice
