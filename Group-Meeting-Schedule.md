@@ -8,7 +8,7 @@ Meetings will take place from 9-10am in Katie's office (NTHP 208).
 * 09/16 - No meeting, Katie at IAH World Groundwater Congress
 * 09/23 - Book club: classical GW paper (Ellie picks)
 * 09/30 - Book club: classical GW paper (Mackenzie picks)
-* 10/07 - TBD
+* 10/07 - Git tutorial led by Rishi
 * 10/14 - TBD
 * 10/21 - Mackenzie defense practice
 * 10/28 - TBD
