@@ -11,8 +11,8 @@ Meetings will take place from 9-10am in Katie's office (NTHP 208).
 * 10/07 - Git tutorial led by Rishi
 * 10/14 - No lab meeting
 * 10/21 - Mackenzie defense practice
-* 10/28 - TBD
-* 11/04 - TBD
+* 10/28 - Book club (Rishi picks)
+* 11/04 - group meeting moved to Friday Nov 6 to meet with Dr. Gardner
 * 11/11 - TBD
 * 11/18 - Ellie Honors presentation practice
 * 11/25 - No meeting, Thanksgiving!
