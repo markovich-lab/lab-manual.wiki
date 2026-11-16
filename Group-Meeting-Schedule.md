@@ -16,6 +16,6 @@ Meetings will take place from 9-10am in Katie's office (NTHP 208).
 * 11/11 - Research Progress Updates
 * 11/18 - Ellie Honors presentation practice
 * 11/25 - No meeting, Thanksgiving!
-* 12/02 - Last meeting of semester
+* 12/02 - NM Water Data Initiative Conference
 
 
